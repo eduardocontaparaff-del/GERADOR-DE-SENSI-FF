@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gerador de Sensibilidade FF</title>
+
+<style>
+
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:50px;
+}
+
+button{
+background:#ff9900;
+border:none;
+padding:15px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.resultado{
+margin-top:30px;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Gerador de Sensibilidade Free Fire</h1>
+
+<button onclick="gerar()">Gerar Sensibilidade</button>
+
+<div class="resultado">
+
+<p>Geral: <span id="geral">-</span></p>
+<p>Red Dot: <span id="red">-</span></p>
+<p>Mira
